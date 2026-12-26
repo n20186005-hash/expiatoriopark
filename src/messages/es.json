@@ -321,7 +321,7 @@
       },
       {
         "heading": "3. Servicios de terceros",
-        "content": "Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad."
+        "content": "Nuestro sitio web puede utilizar servicios de terceros, como Google Maps (para mapas integrados y datos de ubicación), Google Analytics (para análisis de tráfico) y Unsplash (para imágenes). Estos servicios tienen sus propias políticas de privacidad. El enlace meteorológico abre el sitio oficial del Servicio Meteorológico Nacional cuando se selecciona."
       },
       {
         "heading": "4. Sus derechos",
@@ -486,7 +486,7 @@
   "seasonal": {
     "title": "Estrategia de visita por temporada",
     "subtitle": "Análisis conjunto de clima, luz y ritmo de afluencia (basado en climatología promedio local, como referencia de planificación)",
-    "note": "Este es un sitio educativo sin fines de lucro; los datos de la tabla son promedios a largo plazo y conviene completarlos con el pronóstico oficial del día antes de viajar.",
+    "note": "Este es un sitio educativo; los datos de la tabla son promedios a largo plazo y conviene completarlos con el pronóstico oficial del día antes de viajar.",
     "head": [
       "Temporada y meses",
       "Clima típico",
@@ -528,7 +528,7 @@
   "services": {
     "title": "Servicios y facilidades para el visitante",
     "subtitle": "Información neutral y por tipos sobre los servicios cotidianos cerca de la plaza",
-    "neutralNote": "Como sitio educativo sin fines de lucro, solo describimos tipos de servicios y cómo encontrarlos; no recomendamos ningún negocio en particular. La disponibilidad varía según la cuadra, así que consulte siempre en sitio o en fuentes oficiales.",
+    "neutralNote": "Como sitio educativo, solo describimos tipos de servicios y cómo encontrarlos; no recomendamos ningún negocio en particular. La disponibilidad varía según la cuadra, así que consulte siempre en sitio o en fuentes oficiales.",
     "items": [
       {
         "name": "Baños públicos (WC)",
@@ -719,7 +719,7 @@
   "nearby": {
     "title": "Qué hacer y dónde comer cerca del Expiatorio",
     "subtitle": "A poca distancia a pie de la basílica: opciones de día, antojitos de noche y lugares que conviene combinar.",
-    "note": "Como sitio educativo sin fines de lucro, describimos solo tipos de establecimientos, nunca negocios concretos; confirme siempre nombres y horarios en sitio.",
+    "note": "Como sitio educativo, describimos solo tipos de establecimientos, nunca negocios concretos; confirme siempre nombres y horarios en sitio.",
     "cards": [
       {
         "title": "De día · cafés y postrerías",

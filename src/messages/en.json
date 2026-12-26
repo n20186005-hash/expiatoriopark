@@ -321,7 +321,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. The forecast link opens Mexico’s National Meteorological Service website when selected."
       },
       {
         "heading": "4. Your Rights",
@@ -486,7 +486,7 @@
   "seasonal": {
     "title": "Seasonal Visit Strategy",
     "subtitle": "A combined look at climate, light and crowd rhythms (based on long-term average conditions, as a reference for planning)",
-    "note": "This is a non-profit educational site; the figures below are long-term averages and should be complemented by the official daily forecast before you travel.",
+    "note": "This is an educational site; the figures below are long-term averages and should be complemented by the official daily forecast before you travel.",
     "head": [
       "Season & months",
       "Typical weather",
@@ -528,7 +528,7 @@
   "services": {
     "title": "Visitor Services & Facilities Nearby",
     "subtitle": "Neutral, type-based information on the everyday services you may need around the square",
-    "neutralNote": "As a non-profit educational site we only describe types of facilities and general ways to find them - we do not recommend any specific business. Availability varies between blocks, so always check on site or with official sources.",
+    "neutralNote": "As an educational site we only describe types of facilities and general ways to find them - we do not recommend any specific business. Availability varies between blocks, so always check on site or with official sources.",
     "items": [
       {
         "name": "Public restrooms (WC)",
@@ -719,7 +719,7 @@
   "nearby": {
     "title": "Things to Do & Where to Eat Nearby",
     "subtitle": "Within easy walking distance of the basilica: day spots, night food and landmarks worth combining.",
-    "note": "As a non-profit educational site we describe only types of places, never specific businesses; always check current names and hours on site.",
+    "note": "As an educational site we describe only types of places, never specific businesses; always check current names and hours on site.",
     "cards": [
       {
         "title": "By day · cafés & pastry shops",
